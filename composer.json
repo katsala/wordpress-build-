@@ -1,0 +1,8 @@
+{
+  "name": "cardsphere/cardsphere-core",
+  "description": "Card Sphere Core: WordPress plugin for gift card trading with USDT settlement.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": { "php": ">=7.4", "ext-openssl": "*", "ext-json": "*", "ext-mbstring": "*" },
+  "autoload": { "psr-4": { "CardSphere\\": "includes/" } }
+}
